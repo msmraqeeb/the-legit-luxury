@@ -1,0 +1,184 @@
+/* public/css/style.css */
+body {
+            font-family: Iowan Old Style, serif;
+           
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+            background: #EAE2D5;
+            text-align: center;
+            padding-top: 5px;
+        }
+        input[type="text"] {
+            width: 300px;
+            padding: 12px;
+            font-size: 18px;
+            border: 2px solid #ccc;
+            border-radius: 30px;
+            outline: none;
+            background-color: #D1A755;
+        }
+        input[type="text"]:focus {
+            border-color: #D1A755;
+        }
+        .search-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+        .search-wrapper input {
+            padding-left: 40px; /* space for the icon */
+        }
+        .search-wrapper .fa-search {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #000;
+        }
+        .container {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line */
+    gap: 0px; /* Space between items */
+    justify-content: center;
+  }
+
+  .icon-item {
+    display: flex;
+    flex-direction: column; /* Stacks icon and text vertically */
+    align-items: center; /* Centers icon and text horizontally */
+    text-align: center;
+    width: 80px; /* Adjust as needed */
+  }
+  
+  .icon-item-1 {
+    display: flex;
+    flex-direction: column; /* Stacks icon and text vertically */
+    align-items: center; /* Centers icon and text horizontally */
+    text-align: center;
+    width: 250px; /* Adjust as needed */
+  }
+
+  .icon-item i {
+    font-size: 1em; /* Adjust icon size */
+    margin-bottom: 10px;
+    color: #000; /* Icon color */
+  }
+
+  .icon-item .text {
+    font-size: 0.9em;
+    color: #333;
+  }
+  .icon-item .text-1 {
+    font-size: 0.1em;
+    color: #333;
+  }
+  /* Footer */
+    footer{
+      margin-top:auto;
+      background-color: #3C1F1B;
+      color:#F3E8DB;
+      padding:26px 18px 36px;
+      text-align:center;
+      
+    }
+    footer .trust{
+      font-family:"Playfair Display", serif;
+      font-weight:700;
+      font-size:18px;
+      margin:6px 0 6px;
+      background-color:#3C1F1B;
+      
+    }
+    footer .note{
+      color:#EADFCC;
+      font-size:13.5px;
+      margin:0 0 14px;
+    }
+   /* Responsive adjustments */
+@media (max-width: 600px) {
+    body {
+        padding: 0px;
+    }
+    input[type="text"] {
+        font-size: 16px;
+
+    }
+    p {
+        font-size: 12px;
+    }
+    .icon-item, .text, .text-1 {
+        font-size: 10px;
+        width: 50px;
+    }
+    .icon-item-1, .text, .text-1 {
+        font-size: 10px;
+width: 250px;
+    }
+    .padd {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+/* Hide result box until loaded */
+    .result-box {
+        display: none;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 600px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+        .result-box {
+            display: inline-block;
+            background: #D1A755;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            text-align: left;
+        }
+        .verified {
+            color: green;
+            font-weight: bold;
+        }
+        .invalid {
+            color: red;
+            font-weight: bold;
+        }
+        .icon {
+            font-size: 20px;
+            vertical-align: middle;
+        }
+        input[type="text"] {
+            width: 300px;
+            padding: 12px;
+            font-size: 18px;
+            border: 2px solid #ccc;
+            border-radius: 30px;
+            outline: none;
+            background-color: #D1A755;
+        }
+        input[type="text"]:focus {
+            border-color: #D1A755;
+        }
+        .search-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+        .search-wrapper input {
+            padding-left: 40px; /* space for the icon */
+        }
+        .search-wrapper .fa-search {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #000;
+        }
+        .container {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line */
+    gap: 0px; /* Space between items */
+    justify-content: center;
+  }
+
